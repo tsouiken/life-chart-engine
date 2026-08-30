@@ -1,0 +1,6 @@
+pillow
+numpy
+pandas
+matplotlib
+# mediapipe        # optional — face angle/distance checks degrade to WARN without it
+# opencv-python    # optional — required by mediapipe
