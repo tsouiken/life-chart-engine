@@ -13,3 +13,14 @@ dist/
 
 # /go local-md tracker (not for publication)
 .scratch/
+
+# KenEyeCue blind-testing pipeline — keep .gitkeep, ignore data
+keneyecue/photos/*
+!keneyecue/photos/.gitkeep
+keneyecue/survey/*
+!keneyecue/survey/.gitkeep
+keneyecue/out/*
+!keneyecue/out/.gitkeep
+keneyecue/keys/*
+!keneyecue/keys/.gitkeep
+keneyecue/responses*.csv
